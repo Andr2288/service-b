@@ -1,4 +1,4 @@
-package com.lab.serviceb.controller;
+    package com.lab.serviceb.controller;
 
 /*
     @project   service-b
@@ -42,6 +42,7 @@ public class MessageController {
             Map<String, String> response = new HashMap<>();
             response.put("status", "success");
             response.put("runId", batchRequest.getRunId());
+            response.put("channel", batchRequest.getChannel());  // ← Додано
             response.put("message", "Batch received and processing");
 
             return ResponseEntity.ok(response);
